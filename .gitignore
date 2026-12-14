@@ -1,0 +1,15 @@
+
+# Python virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Sensitive or potentially unsafe email samples
+samples/*.eml
+
+# Temporary files
+*.tmp
+*.log

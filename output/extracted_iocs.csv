@@ -1,0 +1,4 @@
+type,value,hostname,classification
+URL,hxxps://blog1seguimentmydomaine2bra[.]me/,blog1seguimentmydomaine2bra.me,Suspicious
+URL,hxxps://fonts[.]googleapis[.]com/css2?family=Signika:wght@300;500;700&display=swap,fonts.googleapis.com,Not flagged
+URL,hxxps://fonts[.]gstatic[.]com,fonts.gstatic.com,Not flagged

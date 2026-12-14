@@ -1,0 +1,12 @@
+EMAIL AUTHENTICATION ANALYSIS
+=============================================
+
+SPF: temperror
+DKIM: none
+DMARC: temperror
+
+ANALYST NOTES
+-------------------------
+A temperror indicates a temporary authentication evaluation problem, not a definitive failure.
+A DKIM result of none means no DKIM signature was reported by the receiving system.
+Authentication results should be interpreted in the context of the complete email headers.
